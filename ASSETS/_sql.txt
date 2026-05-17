@@ -1,0 +1,51 @@
+Create table tz_plano(
+    id int(5) AUTO_INCREMENT NOT NULL,
+    titulo varchar(20),
+    preco varchar(10),
+    descricao varchar(150),
+    tipo varchar(2),
+    PRIMARY KEY (id)
+)
+
+Create table tz_usuario(
+    id int(5) AUTO_INCREMENT NOT NULL,
+    nome varchar(30),
+    email varchar(30),
+    senha varchar(100),
+    cpf varchar(11),
+	tipo int(2),
+	status int(2),
+    PRIMARY KEY (id)
+)
+
+
+Create table tz_contrato(
+    id int(5) AUTO_INCREMENT NOT NULL,
+    idUsuario int(5),
+    idPlano int(5),
+    data varchar(18),
+    status int(2)
+    PRIMARY KEY (id)
+)
+
+
+Create table tz_token(
+    id int(5) AUTO_INCREMENT NOT NULL,
+	id_usuario int(5),
+    data_hora varchar(20),
+    cod_token int(6),
+    status int(2),
+    PRIMARY KEY (id)
+)
+
+
+Create table tz_enquete(
+    id int(5) AUTO_INCREMENT NOT NULL,
+	id_usuario int(5),
+    data_hora varchar(20),
+    pergunta varchar(120),
+    votoOtimo int(3),
+    votoBom int(3),
+    votoRuim int(3),
+    PRIMARY KEY (id)
+)

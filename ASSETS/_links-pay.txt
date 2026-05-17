@@ -1,0 +1,8 @@
+online:
+
+https://www.zipath.net/betazipath/zip-adm/confirma.php?idplano=2t&result=true
+
+----------------
+loccal:
+
+http://localhost/dev/zipath/zip-adm/confirma.php?idplano=2t&result=true

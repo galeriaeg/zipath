@@ -1,0 +1,33 @@
+body{
+	padding:0;
+	margin:0;
+}
+
+.box{
+	width:90%;
+	padding:25px 5%;
+	background:#286dc6;
+	color:#FFF;
+	float:left;
+	position:absolute;
+	z-index:10;
+	bottom:10px;
+	text-align:center;
+	font:normal 14px verdana,arial;
+}
+
+.bt{
+	padding:10px 15px;
+	background:#bbd4f4;
+	color:#2c3e55;
+	border-radius:5px;
+	/*text-decoration:none;*/
+	font-weight:bold;
+	width:190px;
+	margin-top:5px;
+	display:table;
+}
+a.bt:hover{
+	padding:10px 15px;
+	background:#fff;
+}

@@ -1,0 +1,13 @@
+[12-Dec-2023 21:18:12 America/Sao_Paulo] PHP Parse error:  syntax error, unexpected 'else' (T_ELSE) in /home3/galeriae/zipath.net/awe/inscricao/phpauto/envia.php on line 64
+[12-Dec-2023 21:19:12 America/Sao_Paulo] PHP Notice:  Undefined index: email in /home3/galeriae/zipath.net/awe/inscricao/phpauto/envia.php on line 25
+[12-Dec-2023 21:19:12 America/Sao_Paulo] PHP Notice:  Undefined index: nome in /home3/galeriae/zipath.net/awe/inscricao/phpauto/envia.php on line 25
+[12-Dec-2023 21:19:12 America/Sao_Paulo] PHP Notice:  Undefined index: assunto in /home3/galeriae/zipath.net/awe/inscricao/phpauto/envia.php on line 35
+[12-Dec-2023 21:19:12 America/Sao_Paulo] PHP Notice:  Undefined index: msg in /home3/galeriae/zipath.net/awe/inscricao/phpauto/envia.php on line 38
+[12-Dec-2023 21:19:12 America/Sao_Paulo] PHP Notice:  Undefined index: msg in /home3/galeriae/zipath.net/awe/inscricao/phpauto/envia.php on line 43
+[12-Dec-2023 21:21:26 America/Sao_Paulo] PHP Notice:  Undefined index: email in /home3/galeriae/zipath.net/awe/inscricao/phpauto/envia.php on line 25
+[12-Dec-2023 21:21:26 America/Sao_Paulo] PHP Notice:  Undefined index: nome in /home3/galeriae/zipath.net/awe/inscricao/phpauto/envia.php on line 25
+[12-Dec-2023 21:28:51 America/Sao_Paulo] PHP Notice:  Undefined index: email in /home3/galeriae/zipath.net/awe/inscricao/phpauto/envia.php on line 33
+[12-Dec-2023 21:28:51 America/Sao_Paulo] PHP Notice:  Undefined index: nome in /home3/galeriae/zipath.net/awe/inscricao/phpauto/envia.php on line 33
+[12-Dec-2023 21:28:55 America/Sao_Paulo] PHP Notice:  Undefined index: email in /home3/galeriae/zipath.net/awe/inscricao/phpauto/envia.php on line 33
+[12-Dec-2023 21:28:55 America/Sao_Paulo] PHP Notice:  Undefined index: nome in /home3/galeriae/zipath.net/awe/inscricao/phpauto/envia.php on line 33
+[12-Dec-2023 21:29:52 America/Sao_Paulo] PHP Parse error:  syntax error, unexpected '');' (T_CONSTANT_ENCAPSED_STRING) in /home3/galeriae/zipath.net/awe/inscricao/phpauto/envia.php on line 35

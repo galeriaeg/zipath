@@ -1,0 +1,64 @@
+@media only screen and (min-width: 1201px) {
+  .menu {
+    color: #a1c7d8;
+    font:
+      normal 0.9em "Nunito",
+      sans-serif;
+    letter-spacing: 1px;
+    text-decoration: none;
+    margin: 0 20px;
+    transition: 0.3s;
+  }
+  a.menu:hover {
+    color: #fff;
+  }
+
+  .box-menu {
+    float: right;
+  }
+}
+
+/***********/
+/* TABLET */
+/*********/
+@media (min-width: 721px) and (max-width: 1200px) {
+  .menu {
+    color: #a1c7d8;
+    font:
+      normal 0.9em "Nunito",
+      sans-serif;
+    letter-spacing: 1px;
+    text-decoration: none;
+    margin: 0 20px;
+    transition: 0.3s;
+  }
+  a.menu:hover {
+    color: #fff;
+  }
+  .box-menu {
+    float: right;
+  }
+}
+
+/***********/
+/* MOBILE */
+/*********/
+@media (max-width: 720px) {
+  .menu {
+    color: #a1c7d8;
+    font:
+      normal 0.9em "Nunito",
+      sans-serif;
+    letter-spacing: 1px;
+    text-decoration: none;
+    margin: 0 10px;
+    transition: 0.3s;
+  }
+  a.menu:hover {
+    color: #fff;
+  }
+
+  .box-menu {
+    float: center;
+  }
+}

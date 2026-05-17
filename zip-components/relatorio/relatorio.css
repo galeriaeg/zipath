@@ -1,0 +1,94 @@
+@media only screen and (min-width: 1201px) {
+  .input-relatorio {
+    width: 71%;
+    padding: 12px 2%;
+    margin: 0;
+    float: left;
+    border-radius: 4px;
+    background: #ededed;
+    font:
+      normal 1em "Varela Round",
+      sans-serif;
+    color: #555;
+    border: 0;
+    box-shadow: 0 2px 4px #c2c2c2;
+  }
+  .box-relatorio {
+    display: flex;
+    gap: 12px;
+  }
+  .box-relatorio-detalhe {
+    background-color: #ededed;
+    border: 1px solid #d1d1d1;
+    width: 74%;
+    padding: 15px 13% 40px 13%;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+  }
+}
+
+@media (min-width: 721px) and (max-width: 1200px) {
+  .input-relatorio {
+    width: 71%;
+    padding: 12px 2%;
+    margin: 0;
+    float: left;
+    border-radius: 4px;
+    background: #ededed;
+    font:
+      normal 1em "Varela Round",
+      sans-serif;
+    color: #555;
+    border: 0;
+    box-shadow: 0 2px 4px #c2c2c2;
+  }
+  .box-relatorio {
+    display: flex;
+    gap: 12px;
+  }
+  .box-relatorio-detalhe {
+    background-color: #ededed;
+    border: 1px solid #d1d1d1;
+    width: 80%;
+    padding: 15px 10% 40px 10%;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+  }
+}
+
+@media (max-width: 720px) {
+  .input-relatorio {
+    width: auto;
+    padding: 16px 3%;
+    margin: 0;
+    float: left;
+    border-radius: 4px;
+    background: #ededed;
+    font:
+      normal 1em "Varela Round",
+      sans-serif;
+    color: #555;
+    border: 0;
+    box-shadow: 0 2px 4px #c2c2c2;
+  }
+  .box-relatorio {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .box-relatorio-detalhe {
+    background-color: #ededed;
+    border: 1px solid #d1d1d1;
+    width: 80%;
+    padding: 15px 10% 40px 10%;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+  }
+}

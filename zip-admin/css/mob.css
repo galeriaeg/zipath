@@ -1,0 +1,844 @@
+@media (max-width: 720px) {
+  body {
+    margin: 0;
+    padding: 0;
+    background-image: url("../z-img/bg.jpg");
+    background-position: top;
+    background-repeat: repeat-x;
+  }
+
+  form {
+    padding: 0;
+    margin: 0;
+  }
+
+  option {
+    font-size: 1em;
+    margin: 5px 0;
+  }
+
+  img {
+    margin: 0;
+    padding: 0;
+    display: block;
+  }
+
+  label {
+    float: left;
+    margin: 15px 0 5px 0;
+    font:
+      normal 1em "Nunito",
+      sans-serif;
+    color: #999;
+    width: 100%;
+  }
+
+  hr {
+    border: 0;
+    border-top: 1px solid #d3d3d3;
+    margin: 8px 0;
+  }
+
+  a {
+    color: #6554f3;
+    text-decoration: none;
+  }
+  a:hover {
+    color: #1ba1ff;
+    text-decoration: underline;
+  }
+
+  #container {
+    width: 80%;
+    float: left;
+    margin: 0 10%;
+    border: 0px solid red;
+    padding: 0;
+  }
+
+  #contentleft {
+    width: 100%;
+    float: left;
+    border: 0px solid green;
+    text-align: left;
+    margin-top: 0;
+  }
+
+  #contentright {
+    width: 100%;
+    float: right;
+    border: 0px solid green;
+    margin-top: 0;
+  }
+
+  #boxFull {
+    display: block;
+    width: 100%;
+    float: left;
+    padding: 20px 0;
+  }
+
+  #boxRelatorio {
+    width: 70%;
+    height: 290px;
+    float: left;
+    padding: 50px 15% 70px 15%;
+    background: #eee;
+    position: fixed;
+    bottom: 0;
+  }
+
+  .boxtopo {
+    background: #1760be;
+    color: #a1c7d8;
+    width: 80% !important;
+    padding: 20px 10% !important;
+    text-align: center;
+  }
+
+  .boxFlutuante {
+    width: 90% !important;
+    padding: 30px 5%;
+    background: #5647c7;
+    margin: 60px 0;
+    text-align: center;
+    background-image: url("../z-img/bg.png");
+    border-top: 4px solid #493bb3;
+  }
+
+  .boxFooter {
+    background: #555;
+    padding: 50px 0% !important;
+    margin: 60px 0;
+    text-align: center;
+    border-top: 4px solid #444;
+  }
+
+  /***** COLUNAS RESPONSIVAS *****/
+  .col12 {
+    width: 7.487%;
+    background: #cfc;
+    float: left;
+    margin: 0 0.423%;
+  }
+
+  .col6 {
+    width: 15.82%;
+    float: left;
+    margin: 6px 0.423%;
+    text-align: center;
+  }
+
+  .col5 {
+    width: 19.1%;
+    float: left;
+    margin: 6px 0.423%;
+    text-align: center;
+  }
+
+  .col4 {
+    /*width:24.154%;*/
+    width: 49.154%;
+    float: left;
+    margin: 6px 0.423%;
+    text-align: center;
+  }
+
+  .col3 {
+    width: 100%;
+    float: left;
+    margin-bottom: 10px;
+    text-align: left;
+    background: #f0f0f0;
+  }
+
+  .col2 {
+    width: 49.154%;
+    background: #e0e0f1;
+    float: left;
+    margin: 6px 0.423%;
+  }
+
+  .col1 {
+    width: 100%;
+    float: left;
+    margin: 0px 0;
+  }
+
+  .col2smaller {
+    width: 38.154%;
+    background: #e0e0f1;
+    float: right;
+    display: flex;
+    margin: 32px 0;
+  }
+  .col2bigger {
+    width: 60.154%;
+    background: #e0e0f1;
+    float: left;
+    margin: 32px 0;
+  }
+
+  .colorless {
+    background: none;
+  }
+  /***** COLUNAS RESPONSIVAS *****/
+
+  /***** MENU *****/
+  .menu {
+    color: #a1c7d8;
+    font:
+      normal 0.9em "Nunito",
+      sans-serif;
+    letter-spacing: 1px;
+    text-decoration: none;
+    margin: 0 15px;
+    transition: 0.3s;
+  }
+  a.menu:hover {
+    color: #fff;
+  }
+
+  .boxmenu {
+    float: left;
+    display: block !important;
+    width: 100%;
+    margin: 0 auto;
+    text-align: center;
+  }
+  .menunav {
+    float: right;
+    margin: 0 0 50px 0;
+    text-align: left;
+    width: 100%;
+  }
+  /***** MENU *****/
+
+  /***** TEXTO *****/
+  .textoSimples {
+    font:
+      normal 1em "Varela Round",
+      sans-serif;
+    color: #444;
+    border: 0px solid blue;
+    line-height: 25px;
+  }
+
+  .tituloSimples {
+    font:
+      bold 1.4em "Varela Round",
+      sans-serif;
+    color: #999;
+    float: left;
+    width: 100%;
+    margin: 0 0 50px 0;
+  }
+
+  .tagPendente {
+    padding: 1px 5px;
+    background: #aaa;
+    color: #fff;
+    border-radius: 5px;
+  }
+
+  .tagAtivo {
+    padding: 1px 5px;
+    background: #48b100;
+    color: #fff;
+    border-radius: 5px;
+  }
+
+  .tagSuspenso {
+    padding: 1px 5px;
+    background: #f62c2c;
+    color: #fff;
+    border-radius: 5px;
+  }
+
+  .labelBusca {
+    font:
+      normal 1em "Varela Round",
+      sans-serif;
+    color: #444;
+    border: 0px solid blue;
+    line-height: 25px;
+    display: block;
+  }
+
+  .textoUrlZipath {
+    background: #fff;
+    padding: 2px 8px;
+  }
+  /***** TEXTO  *****/
+
+  /***** FORMULARIO  *****/
+
+  .botao-padrao {
+    padding: 12px;
+    width: 100%;
+    font:
+      normal 1em "Varela Round",
+      sans-serif;
+    transition: all 0.2s;
+    border: 0;
+    opacity: 1;
+    background: #2a7ce5;
+    color: #fff;
+    cursor: pointer;
+    border-radius: 4px;
+    float: left;
+    margin: 5px 0 !important;
+  }
+  input.botao-padrao:hover {
+    background: #1760be;
+    color: #fff;
+  }
+
+  .campo-padrao {
+    padding: 10px 2%;
+    padding: 10px 3%;
+    width: 94%;
+    float: left;
+    font:
+      normal 14px "Varela Round",
+      sans-serif;
+    color: #555;
+    border: 1px solid #999;
+    border-radius: 4px;
+  }
+
+  .campo-g {
+    padding: 10px 3%;
+    width: 94%;
+    float: left;
+    font:
+      normal 14px "Varela Round",
+      sans-serif;
+    color: #555;
+    border: 1px solid #999;
+    border-radius: 4px;
+  }
+
+  .campo-m {
+    padding: 10px 3%;
+    width: 94%;
+    float: left;
+    font:
+      normal 14px "Varela Round",
+      sans-serif;
+    color: #555;
+    border: 1px solid #999;
+    border-radius: 4px;
+  }
+
+  .textarea-m {
+    padding: 3%;
+    height: auto;
+    width: 94%;
+    float: left;
+    font:
+      normal 14px "Varela Round",
+      sans-serif;
+    color: #555;
+    border: 1px solid #999;
+    border-radius: 4px;
+    margin-right: 5px;
+  }
+  .textarea-g {
+    padding: 6px;
+    height: auto;
+    width: -webkit-fill-available;
+    float: left;
+    font:
+      normal 14px "Varela Round",
+      sans-serif;
+    color: #555;
+    border: 1px solid #999;
+    border-radius: 4px;
+    margin: 0 0 10px 0;
+  }
+  /***** FORMULARIO  *****/
+
+  /***** IMAGENS *****/
+
+  .logo {
+    height: auto;
+    cursor: pointer;
+    margin: 50px 0;
+    display: block;
+  }
+
+  .iconeUsuario {
+    display: none;
+    float: left;
+  }
+
+  .bars {
+    display: none;
+  }
+
+  /***** IMAGENS *****/
+
+  /***** BOTÕES E  ICONES *****/
+  .btn-pagar {
+    cursor: pointer;
+    margin: 0 12px;
+  }
+  img.btn-pagar:hover {
+    filter: contrast(150%);
+  }
+
+  .icon-social {
+    font-size: 2em;
+    background: #fff;
+    padding: 0 10px;
+    margin: 0;
+    cursor: pointer;
+  }
+  i.icon-social:hover {
+    color: #1760be;
+  }
+
+  .icon-dash {
+    float: left;
+    margin-right: 12px;
+  }
+
+  .btnEdita {
+    padding: 4px;
+    background: #e0e0e0;
+    color: #888;
+    cursor: pointer;
+    border-radius: 50px;
+    margin-left: 20px;
+  }
+  i.btnEdita:hover {
+    background: #e0e0e0;
+    color: #444;
+  }
+
+  .btnVoltar {
+    width: 20px;
+    height: 20px;
+    font-size: 20px;
+    color: #6554f3;
+    cursor: pointer;
+    padding: 12px;
+    border-radius: 40px;
+    border: 1px solid #5041c3;
+    transition: 0.3s;
+  }
+  i.btnVoltar:hover {
+    color: #fff;
+    background: #6554f3;
+    transition: 0.3s;
+    border: 1px solid #5041c3;
+  }
+
+  .btnExcluirReg {
+    width: 20px;
+    height: 20px;
+    text-align: center;
+    font-size: 20px !important;
+    color: #6554f3;
+    cursor: pointer;
+    padding: 12px;
+    border-radius: 40px;
+    margin-left: 50px;
+    border: 1px solid #5041c3;
+  }
+  i.btnExcluirReg:hover {
+    color: #fff;
+    background: #6554f3;
+  }
+
+  .iconChecado {
+    color: #69d060;
+  }
+
+  .iconProblema {
+    color: #ff2828;
+  }
+
+  .iconeAviso {
+    color: #e04b4b;
+    font-size: 1.3em;
+  }
+
+  .iconePago {
+    float: left;
+    margin-right: 3px;
+    margin-top: 1px;
+  }
+
+  .bt-status-on {
+    float: right;
+    cursor: pointer;
+    font-size: 21px !important;
+    color: #4b3bc2;
+    margin-right: 25px;
+  }
+
+  .bt-status-off {
+    float: right;
+    cursor: pointer;
+    font-size: 21px !important;
+    color: #ccc;
+    margin-right: 25px;
+  }
+
+  .bt-deleta {
+    float: right;
+    cursor: pointer;
+    font-size: 20px !important;
+    color: #4b3bc2;
+  }
+
+  .bt-consulta {
+    float: left;
+    cursor: pointer;
+    font-size: 20px !important;
+    color: #4b3bc2;
+  }
+
+  .icon-stripe {
+    float: left;
+    font-size: 20px !important;
+    color: #4b3bc2;
+    margin-right: 10px;
+  }
+  /***** BOTÕES E  ICONES *****/
+
+  /***** BLOCOS *****/
+  .box-logo-nav {
+    align-items: center;
+    display: block;
+    justify-content: space-between;
+  }
+
+  .boxAlertaPagamento {
+    float: left;
+    background: #ffee79;
+    width: 100%;
+    color: #5d5623;
+    padding: 16px 0;
+    font:
+      normal 1em "Varela Round",
+      sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .boxAlertaNotificacao {
+    float: left;
+    background: #ffee79;
+    width: 100%;
+    color: #5d5623;
+    text-align: center;
+    margin: 15px 0 0 0;
+    padding: 8px 0;
+    border-radius: 4px;
+    font:
+      normal 1em "Varela Round",
+      sans-serif;
+  }
+
+  .boxAlertaErro {
+    float: left;
+    background: #e04b4b;
+    width: 100%;
+    color: #fff;
+    text-align: center;
+    margin: 15px 0 0 0;
+    padding: 8px 0;
+    border-radius: 4px;
+    font:
+      normal 1em "Varela Round",
+      sans-serif;
+  }
+
+  .boxAlertaSucesso {
+    float: left;
+    background: #a4f075;
+    width: 100%;
+    color: #3b5e3b;
+    text-align: center;
+    margin-bottom: 20px;
+    padding: 8px 0;
+    border-radius: 4px;
+    font:
+      normal 1em "Varela Round",
+      sans-serif;
+  }
+
+  .fio-full {
+    width: 100%;
+    border-bottom: 1px solid #dedede;
+    height: 36px;
+    float: left;
+    margin: 30px 0 30px 0;
+  }
+
+  .boxFooterTexto {
+    font:
+      normal 1em "Varela Round",
+      sans-serif;
+    color: #999;
+    text-align: center;
+    border: 0px solid #000;
+    width: 80% !important;
+    margin: 0 10% 70px 10% !important;
+  }
+
+  .box-dash {
+    display: flex;
+    align-items: center;
+    margin-bottom: 12px;
+    color: #2a7ce5;
+  }
+
+  .abaOn {
+    float: left;
+    background: #fff;
+    padding: 8px 12px;
+    font:
+      normal 1em "Varela Round",
+      sans-serif;
+    border-radius: 5px 5px 0 0px;
+    border: 1px solid #d6d6d6;
+    border-bottom: 1px #fff solid;
+    color: #444;
+  }
+  .abaOff {
+    float: left;
+    background: #dcdcdc;
+    padding: 8px 12px;
+    font:
+      normal 1em "Varela Round",
+      sans-serif;
+    border-radius: 5px 5px 0 0px;
+    border: 1px solid #d6d6d6;
+    border-bottom: 0;
+    color: #444;
+  }
+  div.abaOff:hover {
+    text-decoration: underline;
+    background: #d4e2f5;
+    cursor: pointer;
+  }
+
+  .fio-simples {
+    width: 100%;
+    border-bottom: 1px solid #dedede;
+    height: 11px;
+    float: left;
+    margin-bottom: 10px;
+  }
+
+  .box-notificacao {
+    width: -webkit-fill-available;
+    background: #f8f8f8;
+    padding: 15px;
+    border-radius: 5px;
+    box-shadow: 0px 5px 8px #ddd;
+    margin-bottom: 20px;
+  }
+
+  .box-nav-footer {
+    display: flex;
+    align-items: center;
+    margin-top: 80px;
+  }
+
+  .nav-msg {
+    margin-top: 25px;
+  }
+
+  .card-autor {
+    background: #f1f1f1;
+    float: left;
+    border-radius: 5px;
+    padding: 15px;
+    margin-top: 30px;
+    box-shadow: 0px 5px 8px #ddd;
+  }
+  /***** BLOCOS *****/
+
+  /***** GRID *****/
+
+  .topobusca {
+    float: left;
+    width: 100%;
+  }
+
+  table,
+  th,
+  td {
+    border: 0;
+    text-align: left;
+    font:
+      normal 0.9em "Varela Round",
+      sans-serif;
+  }
+
+  th {
+    color: #777;
+    background: #d5d5d5;
+    background-image: url(../imgs/bg-head2.png);
+    padding: 10px;
+    font-weight: bold;
+  }
+
+  td {
+    color: #555;
+    background: #eee;
+    padding: 10px;
+  }
+
+  /* paginacao */
+  /* Container que centraliza os itens */
+  .box-nav-pag {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    margin: 5px 0;
+  }
+
+  /* Estilo padrão do botão (Habilitado) */
+  .box-nav-pag button {
+    padding: 8px 16px;
+    cursor: pointer;
+    background-color: #fff;
+    border: 1px solid #bfbae6;
+    color: #4b3bc2;
+    border-radius: 4px;
+    transition: all 0.2s;
+  }
+
+  /* Efeito ao passar o mouse (Hover) */
+  .box-nav-pag button:hover:not(:disabled) {
+    background-color: #f0f0f0;
+    border-color: #6554f3;
+  }
+
+  /* Efeito ao clicar (Ativo) */
+  .box-nav-pag button:active:not(:disabled) {
+    background-color: #ddd;
+    transform: translateY(1px); /* Pequeno efeito de "aperto" */
+  }
+
+  /* Estado Desabilitado */
+  .box-nav-pag button:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+    background-color: #f9f9f9;
+    border-color: #eee;
+  }
+
+  /* Ajuste simples para o texto da página */
+  #label {
+    font-family: sans-serif;
+    font-size: 14px;
+    font-weight: normal;
+    color: #777;
+  }
+  /* paginacao */
+
+  .grid {
+    float: left;
+    margin: 15px 0;
+    width: 100%;
+  }
+
+  .esconde {
+    display: none !important;
+  }
+
+  .headCol1 {
+    width: 98%;
+    float: left;
+    margin: 0;
+    text-align: left;
+    background: #d5d5d5;
+    padding: 1%;
+    font:
+      normal 0.9em "Varela Round",
+      sans-serif;
+    color: #444;
+    background-image: url("../imgs/bg-head2.png");
+    background-position: top;
+    background-repeat: repeat-x;
+  }
+
+  .headCol2 {
+    width: 98%;
+    float: left;
+    margin: 0;
+    text-align: left;
+    background: #c8c8c8;
+    padding: 1%;
+    font:
+      normal 0.9em "Varela Round",
+      sans-serif;
+    color: #444;
+    background-image: url("../imgs/bg-head1.png");
+    background-position: top;
+    background-repeat: repeat-x;
+  }
+
+  .headCol3 {
+    width: 98%;
+    float: left;
+    margin: 0;
+    text-align: left;
+    background: #d5d5d5;
+    padding: 1%;
+    font:
+      normal 0.9em "Varela Round",
+      sans-serif;
+    color: #444;
+    background-image: url("../imgs/bg-head2.png");
+    background-position: top;
+    background-repeat: repeat-x;
+  }
+  .headCol4 {
+    width: 98%;
+    float: left;
+    margin: 0;
+    text-align: left;
+    background: #c8c8c8;
+    padding: 1%;
+    font:
+      normal 0.9em "Varela Round",
+      sans-serif;
+    color: #444;
+    background-image: url("../imgs/bg-head1.png");
+    background-position: top;
+    background-repeat: repeat-x;
+  }
+
+  .headCol5 {
+    width: 98%;
+    float: left;
+    margin-bottom: 25px !important;
+    text-align: left;
+    background: #c8c8c8;
+    padding: 1%;
+    font:
+      normal 0.9em "Varela Round",
+      sans-serif;
+    color: #444;
+    background-image: url("../imgs/bg-head2.png");
+    background-position: top;
+    background-repeat: repeat-x;
+  }
+
+  .tupla {
+    margin-bottom: 2px;
+    background: #eee;
+  }
+
+  /***** GRID *****/
+}

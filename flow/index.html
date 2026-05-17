@@ -1,0 +1,21 @@
+<html>
+  <head>
+    <title>Zipath!</title>
+  </head>
+  <body onload="autosend()">
+    <div class="textSimples">Carregando...</div>
+    <form action="https://www.zipath.net/contador.php" method="POST" id="formz">
+      <input
+        type="hidden"
+        name="urlbig"
+        value="https://www.youtube.com/watch?v=w6o8qbwhlI8"
+      />
+      <input type="hidden" name="meudir" value="flow" />
+    </form>
+    <script>
+      function autosend() {
+        document.getElementById("formz").submit();
+      }
+    </script>
+  </body>
+</html>

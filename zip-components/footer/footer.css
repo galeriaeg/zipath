@@ -1,0 +1,80 @@
+/************/
+/* DESKTOP */
+/**********/
+@media only screen and (min-width: 1201px) {
+  .box-redes {
+    width: 100%;
+    letter-spacing: 2px;
+    color: #999;
+    border-bottom: 1px solid #ccc;
+    text-align: center;
+    height: 14px;
+    float: left;
+    margin: 0 0 40px 0;
+  }
+  .icon-social {
+    font-size: 26px;
+    background: #fff;
+    padding: 0 10px;
+    margin: 0;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  i.icon-social:hover {
+    color: #1760be;
+  }
+}
+
+/***********/
+/* TABLET */
+/*********/
+@media (min-width: 721px) and (max-width: 1200px) {
+  .box-redes {
+    width: 100%;
+    letter-spacing: 2px;
+    color: #999;
+    border-bottom: 1px solid #ccc;
+    text-align: center;
+    height: 14px;
+    float: left;
+    margin: 0 0 40px 0;
+  }
+  .icon-social {
+    font-size: 26px;
+    background: #fff;
+    padding: 0 10px;
+    margin: 0;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  i.icon-social:hover {
+    color: #1760be;
+  }
+}
+
+/***********/
+/* MOBILE */
+/*********/
+@media (max-width: 720px) {
+  .box-redes {
+    width: 100%;
+    letter-spacing: 2px;
+    color: #999;
+    border-bottom: 1px solid #ccc;
+    text-align: center;
+    height: 14px;
+    float: left;
+    margin: 0 0 40px 0;
+  }
+  .icon-social {
+    font-size: 26px;
+    background: #fff;
+    padding: 0 10px;
+    margin: 0;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  i.icon-social:hover {
+    color: #1760be;
+  }
+}

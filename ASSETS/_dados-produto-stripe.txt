@@ -1,0 +1,7 @@
+produto Maxx - anual
+http://localhost/dev/zipath/zip-adm/confirma.php?idplano=2t&result=true
+https://buy.stripe.com/test_eVacPObxI7vb252bIJ
+
+produto Connect- semestral
+http://localhost/dev/zipath/zip-adm/confirma.php?idplano=1&result=true
+https://buy.stripe.com/test_6oEbLK7hseXD10YeUU\

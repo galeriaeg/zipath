@@ -1,0 +1,16 @@
+@import "desk.css";
+@import "lap.css";
+@import "mob.css";
+
+@import "../zip-components/topo/topo.css";
+@import "../zip-components/sobre/sobre.css";
+@import "../zip-components/encurtarUrl/encurtarUrl.css";
+@import "../zip-components/relatorio/relatorio.css";
+@import "../zip-components/parceiros/parceiros.css";
+@import "../zip-components/footer/footer.css";
+
+/*** alerta global ***/
+@import "../zip-components/alerta/alerta.css";
+
+/*** captcha global ***/
+@import "../zip-components/captcha/captcha.css";

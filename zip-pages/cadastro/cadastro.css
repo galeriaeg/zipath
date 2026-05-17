@@ -1,0 +1,152 @@
+.box-plano {
+  border: 0 solid red;
+  font:
+    normal 15px "Varela Round",
+    sans-serif;
+  background-position: top;
+  background-repeat: repeat-x;
+  display: inline-block;
+  padding: 2%;
+  margin: 0;
+  border-radius: 5px;
+  transition: 0.2s;
+}
+.radio-plano {
+  float: left;
+  margin-right: 8px;
+}
+.titulo-plano {
+  margin-bottom: 18px;
+  float: left;
+  width: 100%;
+}
+
+.icone-sucesso {
+  width: 100px;
+  margin-top: 20px;
+}
+
+/**** DESKTOP ****/
+@media only screen and (min-width: 1201px) {
+  .container-planos {
+    margin-bottom: 30px;
+    display: flex;
+    justify-content: space-between;
+  }
+  .box-plano-inativo {
+    width: 45%;
+    background: #eee;
+    background-image: url("../../zip-img/bg-plano-inativo.png");
+    color: #999;
+  }
+  div.box-plano-inativo:hover {
+    color: #555;
+    cursor: pointer;
+    transform: scale(1.1);
+    transition: 0.2s;
+  }
+  .box-plano-ativo {
+    width: 45%;
+    height: 120px;
+    background-image: url("../../zip-img/bg-plano-ativo.png");
+    color: #fff;
+    font:
+      normal 15px "Varela Round",
+      sans-serif;
+  }
+  .icon-olho {
+    width: 21px;
+    cursor: pointer;
+    right: 0;
+    float: inline-end;
+    margin-top: -30px;
+    margin-right: 12px;
+    opacity: 0.6;
+  }
+}
+
+/**** TABLET ****/
+@media (min-width: 721px) and (max-width: 1200px) {
+  .container-planos {
+    margin-bottom: 30px;
+    display: block;
+    justify-content: space-between;
+  }
+  .box-plano-inativo {
+    width: stretch;
+    background: #eee;
+    background-image: url("../../zip-img/bg-plano-inativo.png");
+    color: #999;
+    margin-bottom: 10px;
+    padding: 2.5% 5%;
+  }
+  .box-plano-ativo {
+    width: stretch;
+    height: 120px;
+    background: #eee;
+    background-image: url("../../zip-img/bg-plano-ativo.png");
+    font:
+      normal 1em "Varela Round",
+      sans-serif;
+    background-position: top;
+    background-repeat: repeat-x;
+    display: inline-block;
+    padding: 2.5% 5%;
+    margin: 0 1%;
+    color: #fff;
+    border-radius: 5px;
+    margin-bottom: 10px;
+  }
+  .icon-olho {
+    width: 21px;
+    cursor: pointer;
+    right: 0;
+    float: inline-end;
+    margin-top: -30px;
+    margin-right: 10px;
+    opacity: 0.6;
+  }
+}
+
+/**** MOBILE ****/
+@media (max-width: 720px) {
+  .container-planos {
+    margin-bottom: 30px;
+    display: block;
+    justify-content: space-between;
+  }
+  .box-plano-inativo {
+    width: stretch;
+    background: #eee;
+    background-image: url("../../zip-img/bg-plano-inativo.png");
+    color: #999;
+    margin-bottom: 10px;
+    padding: 2.5% 5%;
+  }
+  .box-plano-ativo {
+    width: stretch;
+    height: 120px;
+    background: #eee;
+    background-image: url("../../zip-img/bg-plano-ativo.png");
+    font:
+      normal 1em "Varela Round",
+      sans-serif;
+    background-position: top;
+    background-repeat: repeat-x;
+    display: inline-block;
+    padding: 2.5% 5%;
+    margin: 0 1%;
+    color: #fff;
+    border-radius: 5px;
+    margin-bottom: 10px;
+  }
+  .icon-olho {
+    width: 21px;
+    cursor: pointer;
+    right: 0;
+    float: inline-end;
+    margin-top: -33px;
+    margin-right: 18px;
+    opacity: 0.6;
+  }
+}

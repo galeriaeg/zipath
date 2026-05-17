@@ -1,0 +1,73 @@
+.malha-alerta {
+  background-color: #000;
+  z-index: 10;
+  opacity: 0.5;
+  height: 100vh;
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+}
+.alert {
+  width: 294px;
+  height: auto;
+  text-align: left;
+  background-color: #eee;
+  box-shadow: 8px 3px 20px 5px rgba(72, 72, 72, 0.5);
+  position: fixed;
+  z-index: 15;
+  padding: 13px;
+  border-radius: 4px;
+  font-weight: 300;
+  font:
+    normal 0.85em "Varela Round",
+    sans-serif;
+  top: 7%;
+  margin-top: 0;
+  left: 50%;
+  margin-left: -160px;
+  line-height: 21px;
+}
+
+.top-al {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.icone-al {
+  width: 16px;
+  height: 16px;
+  margin-right: 6px;
+}
+
+/* .alert div {
+  width: 100%;
+  justify-content: space-between;
+  align-items: baseline;
+  display: flex;
+} */
+
+.al-erro {
+  background-color: #ffe1df;
+  border: 1px solid #ffb0a9;
+  border-left: 4px solid #ffb0a9;
+  color: #db0f00;
+}
+
+.al-sucesso {
+  background-color: #deffdb;
+  border: 1px solid #ace1a8;
+  border-left: 4px solid #78b175;
+  color: #236620;
+}
+
+.al-info {
+  background-color: #fff9ca;
+  border: 1px solid #d5cd92;
+  color: #99967f;
+  border-left: 4px solid #c4bf9a;
+}

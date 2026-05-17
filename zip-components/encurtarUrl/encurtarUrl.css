@@ -1,0 +1,238 @@
+/*************/
+/* DESKTOP  */
+/***********/
+@media only screen and (min-width: 1201px) {
+  .box-encurtar {
+    display: flex;
+    justify-content: left;
+    border: 0 solid red;
+    gap: 7px;
+  }
+  .box-encurtarUrl {
+    display: grid;
+    padding: 50px 13%;
+    margin: 0px 0;
+    text-align: center;
+    background-image: url("../../zip-img/bg.png") !important;
+    border-top: 4px solid #493bb3;
+  }
+
+  .box-campos-url {
+    display: flex;
+    gap: 15px;
+  }
+
+  .box-parceiros {
+    display: inline-block;
+    background: #555 !important;
+    border-top: 4px solid #444;
+  }
+
+  .inp-bigurl {
+    width: 59%;
+    padding: 12px;
+    margin: 0;
+    border: 0;
+    font:
+      normal 1em "Varela Round",
+      sans-serif;
+    border-radius: 4px;
+    box-shadow: 0px 3px 3px #3a2f8e;
+  }
+  .inp-link {
+    width: 22%;
+    padding: 12px;
+    margin: 0;
+    border: 0;
+    font:
+      normal 1em "Varela Round",
+      sans-serif;
+    border-radius: 4px;
+    box-shadow: 0px 3px 3px #3a2f8e;
+  }
+  .boton-zipath {
+    width: auto;
+    padding: 12px 1.5%;
+    margin: 0;
+    border: 0;
+    border-radius: 4px;
+    font:
+      normal 1em "Varela Round",
+      sans-serif;
+    color: #333;
+    background: #cacaca;
+    transition: 0.3s;
+    opacity: 1;
+    float: right;
+    cursor: pointer;
+    box-shadow: 0px 3px 3px #3a2f8e;
+  }
+  button.boton-zipath:hover {
+    background: #5ab8de;
+    color: #fff;
+  }
+  .txt-branco {
+    color: #fff;
+    padding-top: 20px;
+    display: block;
+  }
+}
+
+/***********/
+/* TABLET */
+/*********/
+@media (min-width: 721px) and (max-width: 1200px) {
+  .box-encurtar {
+    display: flex;
+    justify-content: left;
+    border: 0 solid red;
+    gap: 7px;
+  }
+  .box-encurtarUrl {
+    display: grid;
+    padding: 50px 13%;
+    margin: 0px 0;
+    text-align: center;
+    background-image: url("../../zip-img/bg.png") !important;
+    border-top: 4px solid #493bb3;
+  }
+
+  .box-campos-url {
+    display: flex;
+    gap: 15px;
+  }
+  .box-parceiros {
+    display: inline-block;
+    background: #555 !important;
+    border-top: 4px solid #444;
+  }
+
+  .inp-bigurl {
+    width: 59%;
+    padding: 12px;
+    margin: 0;
+    border: 0;
+    font:
+      normal 1em "Varela Round",
+      sans-serif;
+    border-radius: 4px;
+    box-shadow: 0px 3px 3px #3a2f8e;
+  }
+  .inp-link {
+    width: 22%;
+    padding: 12px;
+    margin: 0;
+    border: 0;
+    font:
+      normal 1em "Varela Round",
+      sans-serif;
+    border-radius: 4px;
+    box-shadow: 0px 3px 3px #3a2f8e;
+  }
+  .boton-zipath {
+    width: auto;
+    padding: 12px 1.5%;
+    margin: 0;
+    border: 0;
+    border-radius: 4px;
+    font:
+      normal 1em "Varela Round",
+      sans-serif;
+    color: #333;
+    background: #cacaca;
+    transition: 0.3s;
+    opacity: 1;
+    float: right;
+    cursor: pointer;
+    box-shadow: 0px 3px 3px #3a2f8e;
+  }
+  button.boton-zipath:hover {
+    background: #5ab8de;
+    color: #fff;
+  }
+  .txt-branco {
+    color: #fff;
+    padding-top: 20px;
+    display: block;
+  }
+}
+
+/***********/
+/* MOBILE */
+/*********/
+@media (max-width: 720px) {
+  .box-encurtar {
+    display: flex;
+    justify-content: left;
+    border: 0 solid red;
+    gap: 7px;
+  }
+  .box-encurtarUrl {
+    display: grid;
+    padding: 50px 13%;
+    margin: 0px 0;
+    text-align: center;
+    background-image: url("../../zip-img/bg.png") !important;
+    border-top: 4px solid #493bb3;
+  }
+
+  .box-campos-url {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+  .box-parceiros {
+    display: inline-block;
+    background: #555 !important;
+    border-top: 4px solid #444;
+  }
+
+  .inp-bigurl {
+    width: auto;
+    padding: 16px;
+    margin: 0;
+    border: 0;
+    font:
+      normal 1em "Varela Round",
+      sans-serif;
+    border-radius: 4px;
+    box-shadow: 0px 3px 3px #3a2f8e;
+  }
+  .inp-link {
+    width: auto;
+    padding: 16px;
+    margin: 0;
+    border: 0;
+    font:
+      normal 1em "Varela Round",
+      sans-serif;
+    border-radius: 4px;
+    box-shadow: 0px 3px 3px #3a2f8e;
+  }
+  .boton-zipath {
+    width: auto;
+    padding: 16px 1.5%;
+    margin: 0;
+    border: 0;
+    border-radius: 4px;
+    font:
+      normal 1em "Varela Round",
+      sans-serif;
+    color: #333;
+    background: #cacaca;
+    transition: 0.3s;
+    opacity: 1;
+    float: right;
+    cursor: pointer;
+    box-shadow: 0px 3px 3px #3a2f8e;
+  }
+  button.boton-zipath:hover {
+    background: #5ab8de;
+    color: #fff;
+  }
+  .txt-branco {
+    color: #fff;
+    padding-top: 20px;
+    display: block;
+  }
+}

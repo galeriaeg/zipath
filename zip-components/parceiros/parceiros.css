@@ -1,0 +1,44 @@
+/***********/
+/* DESKTOP */
+/*********/
+@media only screen and (min-width: 1201px) {
+  .logo-parceiro {
+    width: 80%;
+    display: initial;
+  }
+  .box-parceiros {
+    display: inline-block;
+    background: #555 !important;
+    border-top: 4px solid #444;
+  }
+}
+
+/***********/
+/* TABLET */
+/*********/
+@media (min-width: 721px) and (max-width: 1200px) {
+  .logo-parceiro {
+    width: 80%;
+    display: initial;
+  }
+  .box-parceiros {
+    display: inline-block;
+    background: #555 !important;
+    border-top: 4px solid #444;
+  }
+}
+
+/***********/
+/* MOBILE */
+/*********/
+@media (max-width: 720px) {
+  .logo-parceiro {
+    width: 80%;
+    display: initial;
+  }
+  .box-parceiros {
+    display: inline-block;
+    background: #555 !important;
+    border-top: 4px solid #444;
+  }
+}

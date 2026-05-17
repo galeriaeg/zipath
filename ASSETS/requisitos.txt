@@ -1,0 +1,13 @@
+login:
+se email e senha = true 
+	gera token 
+	gera hash base64 para URL
+	grava novo registro na tabToken e exibe tela de autenticação com hash na URL
+	envia email com token
+
+No corpo do email há um link par validar o acesso
+ao clicar carrega pagina, passa o token
+se token existir
+	permite o acesso e destroi o token
+
+exibe tela do Token e envia email com tokende acesso

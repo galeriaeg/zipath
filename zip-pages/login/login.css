@@ -1,0 +1,38 @@
+/**** DESKTOP ****/
+@media only screen and (min-width: 1201px) {
+  .icon-olho {
+    width: 21px;
+    cursor: pointer;
+    right: 0;
+    float: inline-end;
+    margin-top: -30px;
+    margin-right: 10px;
+    opacity: 0.6;
+  }
+}
+
+/**** TABLET ****/
+@media (min-width: 721px) and (max-width: 1200px) {
+  .icon-olho {
+    width: 21px;
+    cursor: pointer;
+    right: 0;
+    float: inline-end;
+    margin-top: -30px;
+    margin-right: 10px;
+    opacity: 0.6;
+  }
+}
+
+/**** MOBILE ****/
+@media (max-width: 720px) {
+  .icon-olho {
+    width: 21px;
+    cursor: pointer;
+    right: 0;
+    float: inline-end;
+    margin-top: -33px;
+    margin-right: 18px;
+    opacity: 0.6;
+  }
+}
