@@ -7,8 +7,10 @@ date_default_timezone_set('America/Sao_Paulo');
 $hoje =  date('d/m/Y H:i');
 
 if ($_SERVER["REQUEST_METHOD"] == "POST") {
-	$nome = $_POST['nome'] ?? '';
-	$email = $_POST['email'] ?? '';
+	//$nome = $_POST['nome'] ?? '';
+	$nome = mb_strtoupper(trim($_POST['nome'] ?? ''), 'UTF-8');
+	$email = mb_strtolower(trim($_POST['email'] ?? ''), 'UTF-8');
+	//$email = $_POST['email'] ?? '';
 	$senha = $_POST['senha'] ?? '';
 	$cpf = $_POST['cpf'] ?? '';
 	$plano = $_POST['plano'] ?? '';
@@ -19,7 +21,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 		(empty($senha)) ||
 		(empty($plano))
 	) {
-		echo "false"; // retorna erro para o JS tratar
+		echo json_encode(["success" => false, "message" => "Todos os campos são obrigatórios."]);
 		exit();
 	} else {
 
@@ -32,8 +34,6 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 			]);
 			exit();
 		}
-
-		$senha = sha1($senha);
 
 		$sql = "SELECT * FROM tz_usuario WHERE email ='$email' OR cpf='$cpf' ";
 		$cons = $conexao->query($sql) or die($conexao->error);
@@ -50,21 +50,20 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 			while ($row = mysqli_fetch_array($cons)) {
 				$idPlano = $row['id'];
 			}
-			//cadastra contrato
+
+			//cadastra novo contrato
 			$sql = "INSERT INTO tz_contrato (
-			idPlano,status,dataPagamento,dataCadastro,cpfUsuario
-			)
-			VALUES(
-			'$idPlano',0,0,'$hoje','$cpf'
+				idPlano,status,dataPagamento,dataCadastro,cpfUsuario
+			)VALUES(
+				'$idPlano',0,0,'$hoje','$cpf'
 			)";
 			$conf = $conexao->query($sql) or die($conexao->error);
 
-			//cadastra usuario
+			//cadastra novo usuario
 			$senha = sha1($senha);
 			$sql = "INSERT INTO tz_usuario (
-			nome,email,senha,cpf,validado,tipo,status
-			)
-			VALUES(
+				nome,email,senha,cpf,validado,tipo,status
+			)VALUES(
 			'$nome','$email','$senha','$cpf','F','2','0'
 			)";
 			$conf = $conexao->query($sql) or die($conexao->error);
@@ -75,11 +74,9 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 			//envia email de validção ao usuário
 			//include_once "cadastroEmailValida.php";
 
-			//echo "<script>window.location.href='conta_valida.php';</script>";
-
 			echo json_encode([
 				"status" => true,
-				"mensagem" => "Cadastro realizado com sucesso!"
+				"mensagem" => "Cadastro realizado com sucesso! Valide sua conta através do email enviado para você."
 			]);
 			exit();
 		}

@@ -93,8 +93,15 @@ async function cadastrarUsuario(event) {
 
     // Agora verificamos o atributo 'status' que veio do PHP
     if (dados.status === true) {
-      window.location.href = "valida-cadastro?cad=true";
-      //montaAlerta(dados.mensagem, "sucess");
+      //window.location.href = "valida-cadastro?cad=true";
+      nome.value = "";
+      email.value = "";
+      cpf.value = "";
+      senha.value = "";
+      plano.value = "";
+      montaAlerta(dados.mensagem, "sucess");
+
+      //limpar campos
       return true;
     } else {
       console.log("Falha ao cadastrar usuário.");

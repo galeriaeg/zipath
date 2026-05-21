@@ -1,6 +1,5 @@
 
 <?php
-
 $destinatatio	= $email;
 $destinoCopia = "galeriaeg@gmail.com";
 
@@ -20,7 +19,7 @@ $message = "
     valide sua conta <strong>Zipath!</strong> clicando no botão abaixo e tenha acesso total a sua área administrativa para encurtar e gerenciar suas URLs.
 	<br />
     
-	<a href='https://www.zipath.net/conta_valida_conta.php?email=$email&u=$ultimoIDUsuarioBase'>
+	<a href='https://www.zipath.net/validaNovoCadastro.php?email=$email&u=$ultimoIDUsuarioBase'>
     <img src='https://www.zipath.net/zip-img/btn-validar-conta.png' style='margin:20px 0;cursor:pointer' />
     </a>
 	

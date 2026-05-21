@@ -65,9 +65,9 @@
 				} else {
 					$tipolabel = "Anual";
 					echo "
-									<div id='boxPlanoMaxx' class='box-plano box-plano-ativo'>
+									<div id='boxPlanoMaxx' class='box-plano box-plano-inativo'>
 									<strong class='titulo-plano'>$titulo 
-									<input type='radio' class='radio-plano' checked name='plano' value='A' onclick='setaPlano(this.value);' />
+									<input type='radio' class='radio-plano' name='plano' value='A' onclick='setaPlano(this.value);' />
 									</strong>
 									<strong>R$ $precoReal</strong>	
 									<br />- $tipolabel<br />
